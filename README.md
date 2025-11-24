@@ -2,6 +2,12 @@
 
 - [Japanese Version (README_ja.md)](./README_ja.md)
 - [Chinese Version (README_zh.md)](./README_zh.md)
+- [Spanish Version (README_es.md)](./README_es.md)
+- [French Version (README_fr.md)](./README_fr.md)
+- [Russian Version (README_ru.md)](./README_ru.md)
+- [Portuguese Version (README_pt.md)](./README_pt.md)
+- [Hindi Version (README_hi.md)](./README_hi.md)
+- [Arabic Version (README_ar.md)](./README_ar.md)
 
 ## Conclusion (Key Points First)
 

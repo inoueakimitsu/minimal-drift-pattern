@@ -2,6 +2,12 @@
 
 - [English Version (README.md)](./README.md)
 - [Chinese Version (README_zh.md)](./README_zh.md)
+- [Spanish Version (README_es.md)](./README_es.md)
+- [Portuguese Version (README_pt.md)](./README_pt.md)
+- [Russian Version (README_ru.md)](./README_ru.md)
+- [French Version (README_fr.md)](./README_fr.md)
+- [Hindi Version (README_hi.md)](./README_hi.md)
+- [Arabic Version (README_ar.md)](./README_ar.md)
 
 ## 結論（先に要点だけ）
 

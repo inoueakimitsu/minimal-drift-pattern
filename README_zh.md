@@ -1,7 +1,13 @@
 # Minimal Drift Pattern (最小漂移模式)
 
-- [Japanese Version (README_ja.md)](./README_ja.md)
 - [English Version (README.md)](./README.md)
+- [Japanese Version (README_ja.md)](./README_ja.md)
+- [Spanish Version (README_es.md)](./README_es.md)
+- [Portuguese Version (README_pt.md)](./README_pt.md)
+- [Russian Version (README_ru.md)](./README_ru.md)
+- [French Version (README_fr.md)](./README_fr.md)
+- [Hindi Version (README_hi.md)](./README_hi.md)
+- [Arabic Version (README_ar.md)](./README_ar.md)
 
 ## 结论（重点先行）
 
